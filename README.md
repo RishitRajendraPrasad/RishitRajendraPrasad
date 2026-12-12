@@ -16,4 +16,4 @@ HTML, CSS, JavaScript and Git
 ## Open to work
 Available for posters, social media designs and simple websites.
 
-📫 Contact: [your email or LinkedIn link]
+📫 Contact: rishit.rajendraprasad@gmail.com
