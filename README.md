@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Rishit 👋
 
-<!--
-**RishitRajendraPrasad/RishitRajendraPrasad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First-year CSE student at Ramaiah University of Applied Sciences, Bengaluru.
 
-Here are some ideas to get you started:
+## What I do
+- Python basics and AI-assisted development
+- ESP32 hardware projects
+- Graphic design: posters, social media posts, logos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project
+**ESP32 Fruit Sorter**: sorts fruit by colour using the Adafruit TCS34725 sensor.
+
+## Currently learning
+HTML, CSS, JavaScript and Git
+
+## Open to work
+Available for posters, social media designs and simple websites.
+
+📫 Contact: [your email or LinkedIn link]
